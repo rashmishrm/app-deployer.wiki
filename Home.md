@@ -10,3 +10,4 @@ Changes pending in REST API:
 3) Rest specs applied to all api's . After create, 201, header to return created id.
 4) Proper message return.
 5) Error Handling
+6) Move all configuration type things to yml, property file. For e.g.: mysql connection parameters are currently in all the files. this should be centralized.
